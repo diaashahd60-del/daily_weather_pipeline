@@ -1,0 +1,4 @@
+city,days_count,avg_max_c,avg_min_c,hottest_day_c,coldest_night_c,total_rain_mm,rainy_days
+Berlin,7,3.0,-0.1,7.0,-1.0,0.7,1.0
+Cairo,7,18.8,12.1,20.9,10.3,0.0,0.0
+Tokyo,7,16.2,8.7,20.7,6.0,18.2,3.0

@@ -9,7 +9,7 @@ An end-to-end weather data engineering and analytics project implementing the **
 - **Visualization Layer (`Power BI`):** Delivers an interactive report over the Gold layer with KPI cards, temperature and rainfall visuals, and city filtering.
 
 ## dbt Models & Data Quality Tests
-- **Models (`weather_gold/models/`):** Transforms weather records into business-ready daily and weekly city metrics, including average temperature (`temp_avg_c`), day classification (`day_type`: `'Rainy'` or `'Dry'`), hottest day, coldest night, total rainfall, and rainy days count.
+- **Models (`weather_gold/models/example/`):** Transforms weather records into business-ready daily and weekly city metrics, including maximum temperature (`Max of temp_max_c`), day classification (`day_type`: `'Rainy'` or `'Dry'`), hottest day, coldest night, total rainfall, and rainy days count.
 - **Schema & Tests (`schema.yml`):** Enforces `not_null`, `unique`, and `accepted_values` tests (`['Rainy', 'Dry']`) across key columns and models.
 
 ## Power BI Dashboard
